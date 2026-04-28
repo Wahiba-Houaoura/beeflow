@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ic_bee_notify.xml
+  Simple vector bee icon used in the completion notification.
+  Single-color so it works as a notification small icon (must be white/alpha only).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Body (oval) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,7 C9.24,7 7,9.24 7,12 C7,14.76 9.24,17 12,17 C14.76,17 17,14.76 17,12 C17,9.24 14.76,7 12,7 Z" />
+
+    <!-- Stripes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,11 L15,11 L15,13 L9,13 Z"
+        android:fillAlpha="0.5"/>
+
+    <!-- Wings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M8,8 C6,6 4,7 4,9 C4,11 6,11 8,10 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.8"
+        android:pathData="M16,8 C18,6 20,7 20,9 C20,11 18,11 16,10 Z" />
+
+    <!-- Antennae -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M10.5,7 L8.5,4" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M13.5,7 L15.5,4" />
+
+</vector>
